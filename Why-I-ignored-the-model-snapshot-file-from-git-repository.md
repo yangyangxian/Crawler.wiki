@@ -12,4 +12,4 @@ My solution is to keep an own copy of **model snapshot file** for each developme
 
 So what we need to do is to manage the dbcontext and entity files properly.
 
-If a developer loses his **model snapshot file**, he can generate the file by using command `add-migration` on his machine. Of course, the generation must be based on the **dbcontext and entity files** which is corresponing with the database on his machine. 
+If a developer loses his **model snapshot file**, he can generate the file by using command `add-migration` on his machine. Of course, the generation must be based on the **dbcontext and entity files** whose version is corresponing with the database on his machine. 
