@@ -2,7 +2,7 @@ Related commit: [Ignore the model snapshot file](https://github.com/yangyangxian
 
 I'm working on development on two machines. Each machine has its own database.
 
-When I updated **model snapshot file** from one computer A, the other machine B pull the commits and get the updated **model snapshot file**. 
+When I updated **model snapshot file** from computer A, the other machine B pull the commits and get the updated **model snapshot file**. 
 
 But here is the question: the database schema is actually differenct from what are recorded in the **model snapshot file**. When I want to apply the changes on computer A to the database on computer B, the `add-migration` doesn't work. Becasue when I pull the commits from git, I got the all the updated **dbcontext and entity files** and **model snapshot file**. They have no differences so the entity framework will not generate any migration code.
 
